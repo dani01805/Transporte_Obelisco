@@ -1,0 +1,9 @@
+table{
+ width: 50%;   
+}
+table,
+th,
+td {
+ border: 3px solid sienna;
+ text-align: center;
+}
